@@ -1,0 +1,8 @@
+Flask
+pandas
+scikit-learn
+SQLAlchemy
+Flask-Cors
+Flask-RESTful
+numpy
+requests
